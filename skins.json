@@ -1761,7 +1761,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -1841,7 +1843,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -1976,7 +1980,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -2101,7 +2107,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -2169,7 +2177,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -3973,7 +3983,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -4387,7 +4399,9 @@
               0.260852307
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8350209132",
+        "anchorMode": "meshId"
       },
       "displayName": "BLIGHT",
       "available": true,
@@ -4509,7 +4523,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -5043,7 +5059,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -5094,7 +5112,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -5145,7 +5165,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -5206,7 +5228,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -5308,7 +5332,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -5415,7 +5441,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -6483,7 +6511,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -7105,7 +7135,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -7427,7 +7459,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -7478,7 +7512,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -7865,7 +7901,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -7913,7 +7951,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -7979,7 +8019,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -10456,7 +10498,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -12575,7 +12619,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -12641,7 +12687,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -12729,7 +12777,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -12850,7 +12900,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -12942,7 +12994,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -12993,7 +13047,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -13111,7 +13167,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -13255,7 +13313,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -13893,7 +13953,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -15442,7 +15504,9 @@
               0.15682367980480194
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "available": true,
       "family": "Bat",
@@ -15491,7 +15555,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -15654,7 +15720,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -15723,7 +15791,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -15790,7 +15860,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -15856,7 +15928,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -15949,7 +16023,9 @@
               4.012657165527344
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId"
       },
       "family": "Machete",
       "kind": "modelSwap"
@@ -16205,7 +16281,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -16256,7 +16334,9 @@
               3.4810802936553955
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId"
       },
       "family": "Rambo",
       "kind": "modelSwap"
@@ -16883,7 +16963,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -16948,7 +17030,9 @@
               0.9815569519996643
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId"
       },
       "family": "Wrench",
       "kind": "modelSwap"
@@ -17258,7 +17342,9 @@
               0.41791751980781555
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId"
       },
       "family": "Bat",
       "kind": "modelSwap"
@@ -17466,7 +17552,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -17597,7 +17685,9 @@
               1.3506113290786743
             ]
           }
-        ]
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
@@ -17648,5 +17738,5 @@
     }
   },
   "modelDataVersion": 1,
-  "stage": "runtime-ready"
+  "stage": "github-runtime-candidate"
 }
