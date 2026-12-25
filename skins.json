@@ -18317,11 +18317,17 @@
         },
         "11797608211": {
           "TextureID": "117884423656010",
-          "removeSurfaceAppearance": true
+          "removeSurfaceAppearance": false,
+          "surfaceAppearance": {
+            "ColorMap": "117884423656010"
+          }
         },
         "11797619234": {
           "TextureID": "117884423656010",
-          "removeSurfaceAppearance": true
+          "removeSurfaceAppearance": false,
+          "surfaceAppearance": {
+            "ColorMap": "117884423656010"
+          }
         }
       },
       "displayName": "Thin Ice"
