@@ -37,11 +37,11 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Rambo"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Magnum": {
       "meshIds": [
@@ -55,13 +55,13 @@
       "excludedMeshIds": [
         "7193338088"
       ],
-      "runtimeAuxiliary": [],
+      "runtimeNames": [
+        "Magnum"
+      ],
       "holsteredFallback": {
         "7193327827": "6338511107"
       },
-      "runtimeNames": [
-        "Magnum"
-      ]
+      "runtimeAuxiliary": []
     },
     "UMP": {
       "meshIds": [
@@ -72,11 +72,11 @@
       ],
       "category": "gun",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "UMP-45"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "SCAR-H": {
       "meshIds": [
@@ -92,11 +92,11 @@
         "6381115369",
         "6381116180"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "SCAR-H-1"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "TEC-9": {
       "meshIds": [
@@ -110,11 +110,11 @@
         "6381115369",
         "6381116180"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "TEC-9"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "M320": {
       "meshIds": [
@@ -127,11 +127,11 @@
       "excludedMeshIds": [
         "8657661705"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "M320-1"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "G17": {
       "meshIds": [
@@ -148,15 +148,15 @@
       ],
       "category": "gun",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
+      "runtimeNames": [
+        "G-17"
+      ],
       "holsteredFallback": {
         "8302676520": "9414873706",
         "8302678913": "9414872498",
         "8302677638": "9414874537"
       },
-      "runtimeNames": [
-        "G-17"
-      ]
+      "runtimeAuxiliary": []
     },
     "MAC-10": {
       "meshIds": [
@@ -168,11 +168,11 @@
       "excludedMeshIds": [
         "6274428173"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "MAC-10"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Sledgehammer": {
       "meshIds": [
@@ -180,11 +180,11 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Sledgehammer"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "RPG-7": {
       "meshIds": [
@@ -193,11 +193,11 @@
       ],
       "category": "gun",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "RPG-7"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Beretta": {
       "meshIds": [
@@ -209,11 +209,11 @@
       ],
       "category": "gun",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Beretta"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Taiga": {
       "meshIds": [
@@ -221,11 +221,11 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Taiga"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Shovel": {
       "meshIds": [
@@ -233,11 +233,11 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Shovel"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "SKS": {
       "meshIds": [
@@ -250,11 +250,11 @@
       "excludedMeshIds": [
         "9276259427"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "SKS"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "MP7": {
       "meshIds": [
@@ -267,11 +267,11 @@
       ],
       "category": "gun",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "MP7"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "G18": {
       "meshIds": [
@@ -286,20 +286,20 @@
         "8302678913",
         "8302677638"
       ],
+      "category": "gun",
       "excludedMeshIds": [
         "13410216953"
       ],
-      "category": "gun",
       "skinSourceFamily": "G17",
-      "runtimeAuxiliary": [],
+      "runtimeNames": [
+        "G-18"
+      ],
       "holsteredFallback": {
         "8302676520": "9414873706",
         "8302678913": "9414872498",
         "8302677638": "9414874537"
       },
-      "runtimeNames": [
-        "G-18"
-      ]
+      "runtimeAuxiliary": []
     },
     "AKS": {
       "meshIds": [
@@ -315,6 +315,10 @@
         "6381115369",
         "6381116180"
       ],
+      "runtimeNames": [
+        "AKS-74U"
+      ],
+      "holsteredFallback": [],
       "runtimeAuxiliary": [
         {
           "meshId": "13703999469",
@@ -322,10 +326,6 @@
           "role": "BasePart2",
           "inheritFromMeshId": "8373294267"
         }
-      ],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "AKS-74U"
       ]
     },
     "Wrench": {
@@ -334,11 +334,11 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Wrench"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Tommy": {
       "meshIds": [
@@ -348,11 +348,11 @@
       ],
       "category": "gun",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Tommy"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "FNP": {
       "meshIds": [
@@ -369,26 +369,29 @@
         "8004616668",
         "8969983515"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "FNP-45"
-      ]
-    },
-    "Balisong": {
-      "meshIds": [
-        "14983725068",
-        "14983724475",
-        "14983718375",
-        "14983725628"
       ],
-      "category": "melee",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
       "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "FN-FAL": {
+      "meshIds": [
+        "8686477616",
+        "8686476113",
+        "8686472580",
+        "8686470141"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [
+        "6381115369",
+        "6381116180"
+      ],
       "runtimeNames": [
-        "Balisong"
-      ]
+        "FN-FAL"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Bat": {
       "meshIds": [
@@ -396,11 +399,11 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Bat"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Mare": {
       "meshIds": [
@@ -413,11 +416,11 @@
       "excludedMeshIds": [
         "7988168771"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Mare"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Chainsaw": {
       "meshIds": [
@@ -437,11 +440,11 @@
       "excludedMeshIds": [
         "14983384566"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Chainsaw"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Crowbar": {
       "meshIds": [
@@ -449,11 +452,209 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Crowbar"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Bayonet": {
+      "meshIds": [
+        "14982950107"
+      ],
+      "category": "melee",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Bayonet"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Sawed-Off": {
+      "meshIds": [
+        "6332445788",
+        "6332444961",
+        "13702857957",
+        "13702940602",
+        "13702858666"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Sawn-Off"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Balisong": {
+      "meshIds": [
+        "14983725068",
+        "14983724475",
+        "14983718375",
+        "14983725628"
+      ],
+      "category": "melee",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Balisong"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Deagle": {
+      "meshIds": [
+        "8373280856",
+        "8373221756",
+        "8373279536",
+        "8373277699"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [
+        "8969983515"
+      ],
+      "runtimeNames": [
+        "Deagle"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Scout": {
+      "meshIds": [
+        "9778535074",
+        "9778540980",
+        "9778540201",
+        "9778539357",
+        "9778538440",
+        "9778537695",
+        "9778536281"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Scout"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Ithaca": {
+      "meshIds": [
+        "8359602375",
+        "8359601953"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [
+        "6332444961"
+      ],
+      "runtimeNames": [
+        "Ithaca-37"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Katana": {
+      "meshIds": [
+        "14983759008",
+        "8501367185"
+      ],
+      "category": "melee",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Katana"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Golf Club": {
+      "meshIds": [
+        "14983546684"
+      ],
+      "category": "melee",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Golf Club",
+        "GolfClub"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
+    },
+    "Uzi": {
+      "meshIds": [
+        "8417355116",
+        "8417351591",
+        "8417354151",
+        "8417353134",
+        "11797608211",
+        "11797619234"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Uzi"
+      ],
+      "holsteredFallback": [
+        {
+          "sourceRole": "BasePart",
+          "liveMeshId": "11797608211"
+        },
+        {
+          "sourceRole": "SightsPart",
+          "liveMeshId": "11797619234"
+        }
+      ],
+      "runtimeAuxiliary": []
+    },
+    "1911": {
+      "meshIds": [
+        "8969974903",
+        "8969972509",
+        "8969980449",
+        "8969981592"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [
+        "8969983515"
+      ],
+      "runtimeAuxiliary": [],
+      "runtimeNames": [
+        "M1911"
+      ],
+      "holsteredFallback": [],
+      "displayName": "M1911"
+    },
+    "Super-Shorty": {
+      "meshIds": [
+        "8369736984",
+        "8369738413",
+        "8369737655",
+        "7193503851"
+      ],
+      "category": "gun",
+      "excludedMeshIds": [
+        "6332444961"
+      ],
+      "runtimeNames": [
+        "Super-Shorty"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": [
+        {
+          "meshId": "7193503851",
+          "inheritFrom": "Base",
+          "role": "Shellport"
+        }
       ]
+    },
+    "Machete": {
+      "meshIds": [
+        "14984016481"
+      ],
+      "category": "melee",
+      "excludedMeshIds": [],
+      "runtimeNames": [
+        "Machete"
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "M4A1": {
       "meshIds": [
@@ -471,212 +672,11 @@
         "6381115369",
         "6381116180"
       ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "M4A1-1"
-      ]
-    },
-    "Sawed-Off": {
-      "meshIds": [
-        "6332445788",
-        "6332444961",
-        "13702857957",
-        "13702940602",
-        "13702858666"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Sawn-Off"
-      ]
-    },
-    "FN-FAL": {
-      "meshIds": [
-        "8686477616",
-        "8686476113",
-        "8686472580",
-        "8686470141"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [
-        "6381115369",
-        "6381116180"
-      ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "FN-FAL"
-      ]
-    },
-    "Deagle": {
-      "meshIds": [
-        "8373280856",
-        "8373221756",
-        "8373279536",
-        "8373277699"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [
-        "8969983515"
-      ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Deagle"
-      ]
-    },
-    "Scout": {
-      "meshIds": [
-        "9778535074",
-        "9778540980",
-        "9778540201",
-        "9778539357",
-        "9778538440",
-        "9778537695",
-        "9778536281"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Scout"
-      ]
-    },
-    "Ithaca": {
-      "meshIds": [
-        "8359602375",
-        "8359601953"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [
-        "6332444961"
-      ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Ithaca-37"
-      ]
-    },
-    "Katana": {
-      "meshIds": [
-        "14983759008",
-        "8501367185"
-      ],
-      "category": "melee",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Katana"
-      ]
-    },
-    "Golf Club": {
-      "meshIds": [
-        "14983546684"
-      ],
-      "category": "melee",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Golf Club",
-        "GolfClub"
-      ]
-    },
-    "1911": {
-      "meshIds": [
-        "8969974903",
-        "8969972509",
-        "8969980449",
-        "8969981592"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [
-        "8969983515"
-      ],
-      "runtimeNames": [
-        "M1911"
-      ],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "displayName": "M1911"
-    },
-    "Uzi": {
-      "meshIds": [
-        "8417355116",
-        "8417351591",
-        "8417354151",
-        "8417353134",
-        "11797608211",
-        "11797619234"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [
-        {
-          "sourceRole": "BasePart",
-          "liveMeshId": "11797608211"
-        },
-        {
-          "sourceRole": "SightsPart",
-          "liveMeshId": "11797619234"
-        }
-      ],
-      "runtimeNames": [
-        "Uzi"
-      ]
-    },
-    "Super-Shorty": {
-      "meshIds": [
-        "8369736984",
-        "8369738413",
-        "8369737655",
-        "7193503851"
-      ],
-      "category": "gun",
-      "excludedMeshIds": [
-        "6332444961"
-      ],
-      "runtimeAuxiliary": [
-        {
-          "meshId": "7193503851",
-          "inheritFrom": "Base",
-          "role": "Shellport"
-        }
       ],
       "holsteredFallback": [],
-      "runtimeNames": [
-        "Super-Shorty"
-      ]
-    },
-    "Machete": {
-      "meshIds": [
-        "14984016481"
-      ],
-      "category": "melee",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Machete"
-      ]
-    },
-    "Bayonet": {
-      "meshIds": [
-        "14982950107"
-      ],
-      "category": "melee",
-      "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
-      "runtimeNames": [
-        "Bayonet"
-      ]
+      "runtimeAuxiliary": []
     },
     "Metal Bat": {
       "meshIds": [
@@ -684,12 +684,12 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Metal Bat",
         "MetalBat"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Baton": {
       "meshIds": [
@@ -699,11 +699,11 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "BBaton"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "Fire Axe": {
       "meshIds": [
@@ -711,12 +711,12 @@
       ],
       "category": "melee",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "Fire Axe",
         "FireAxe"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     },
     "BFG": {
       "meshIds": [
@@ -728,12 +728,12 @@
       ],
       "category": "gun",
       "excludedMeshIds": [],
-      "runtimeAuxiliary": [],
-      "holsteredFallback": [],
       "runtimeNames": [
         "BFG-1",
         "BFG"
-      ]
+      ],
+      "holsteredFallback": [],
+      "runtimeAuxiliary": []
     }
   },
   "schemaVersion": "2.0.0",
@@ -1620,17 +1620,17 @@
       "meshIds": [
         "8501636555"
       ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Wrench",
-      "kind": "appearance",
-      "textureID": "15451673831",
       "surfaceAppearance": {
         "ColorMap": "15451673568",
         "NormalMap": "15451674169",
         "RoughnessMap": "15451674374",
         "MetalnessMap": "15451672959"
-      }
+      },
+      "available": true,
+      "removeSurfaceAppearance": true,
+      "kind": "appearance",
+      "textureID": "15451673831",
+      "family": "Wrench"
     },
     "fireaxe_xo": {
       "meshIds": [
@@ -1768,16 +1768,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
@@ -1857,16 +1857,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
@@ -2001,16 +2001,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
         "anchorSize": [
           0.144665182,
           3.039668083,
           0.594120026
         ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983928996"
       },
       "family": "Rambo",
@@ -2135,39 +2135,39 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
       "kind": "modelSwap"
     },
     "1911_ironsight": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "13388236414",
-      "available": true,
-      "family": "1911",
-      "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "13388236414",
         "NormalMap": "13388219329",
         "RoughnessMap": "13388219893",
         "MetalnessMap": "13388218612"
       },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "13388236414",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
       "displayName": "Ironsight"
     },
     "rambo_bowie_blackpearl": {
@@ -2212,16 +2212,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
         "anchorSize": [
           0.144665182,
           3.039668083,
           0.594120026
         ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983928996"
       },
       "family": "Rambo",
@@ -2337,16 +2337,16 @@
           "TextureID": "125621272937139",
           "removeSurfaceAppearance": true
         },
-        "8434177000": {
-          "TextureID": "125621272937139",
+        "6274428173": {
+          "TextureID": "6274428273",
           "removeSurfaceAppearance": true
         },
         "8434177639": {
           "TextureID": "125621272937139",
           "removeSurfaceAppearance": true
         },
-        "6274428173": {
-          "TextureID": "6274428273",
+        "8434177000": {
+          "TextureID": "125621272937139",
           "removeSurfaceAppearance": true
         }
       },
@@ -2621,17 +2621,17 @@
       "meshIds": [
         "8501636555"
       ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Wrench",
-      "kind": "appearance",
-      "textureID": "16688441788",
       "surfaceAppearance": {
         "ColorMap": "16688441788",
         "NormalMap": "16688443867",
         "RoughnessMap": "16688444803",
         "MetalnessMap": "16688442409"
-      }
+      },
+      "available": true,
+      "removeSurfaceAppearance": true,
+      "kind": "appearance",
+      "textureID": "16688441788",
+      "family": "Wrench"
     },
     "baton_marbleized": {
       "meshIds": [
@@ -2714,17 +2714,17 @@
       "meshIds": [
         "8501636555"
       ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Wrench",
-      "kind": "appearance",
-      "textureID": "15177035163",
       "surfaceAppearance": {
         "ColorMap": "15177035163",
         "NormalMap": "15177053203",
         "RoughnessMap": "15177053981",
         "MetalnessMap": "15177052525"
-      }
+      },
+      "available": true,
+      "removeSurfaceAppearance": true,
+      "kind": "appearance",
+      "textureID": "15177035163",
+      "family": "Wrench"
     },
     "magnum_ironhammer": {
       "meshIds": [
@@ -4154,16 +4154,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
         "anchorSize": [
           0.144665182,
           3.039668083,
           0.594120026
         ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983928996"
       },
       "family": "Rambo",
@@ -4186,23 +4186,23 @@
       }
     },
     "1911_sandwaves": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "15998635906",
-      "available": true,
-      "family": "1911",
-      "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "15998635906",
         "NormalMap": "15998637184",
         "RoughnessMap": "15998637521",
         "MetalnessMap": "15998636834"
       },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "15998635906",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
       "displayName": "Sandwaves"
     },
     "shovel_heartbreaker": {
@@ -4239,23 +4239,23 @@
       "textureID": "13387793497"
     },
     "1911_rebel": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "13410196884",
-      "available": true,
-      "family": "1911",
-      "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "13410196884",
         "NormalMap": "13410197562",
         "RoughnessMap": "13410199143",
         "MetalnessMap": "13410198420"
       },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "13410196884",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
       "displayName": "Rebel"
     },
     "tec9_burgundypine": {
@@ -4334,14 +4334,15 @@
     },
     "mare_blight": {
       "textureID": "105122232936802",
+      "family": "Mare",
+      "available": true,
       "surfaceAppearance": {
         "ColorMap": "122375267094135",
         "NormalMap": "79564232691902",
         "RoughnessMap": "117859854155800",
         "MetalnessMap": "138390724374881"
       },
-      "available": true,
-      "family": "Mare",
+      "kind": "modelSwap",
       "modelData": {
         "parts": [
           {
@@ -4585,19 +4586,18 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8350209132",
         "anchorSize": [
           0.180000007,
           0.980000019,
           3.438999891
         ],
+        "anchorMeshId": "8350209132",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8350209132"
       },
-      "kind": "modelSwap",
       "displayName": "BLIGHT"
     },
     "deagle_ember": {
@@ -4708,16 +4708,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
         "anchorSize": [
           0.400000006,
           3.849999905,
           0.400000006
         ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983650592"
       },
       "family": "Bat",
@@ -5172,23 +5172,23 @@
       }
     },
     "1911_stainless": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "13842569053",
-      "available": true,
-      "family": "1911",
-      "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "13842569053",
         "NormalMap": "13841646259",
         "RoughnessMap": "13841646833",
         "MetalnessMap": "13841645564"
       },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "13842569053",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
       "displayName": "Stainless"
     },
     "bayonet_violet": {
@@ -5256,16 +5256,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
         "anchorSize": [
           0.21553883,
           2.29999876,
           0.548638344
         ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8501636555"
       },
       "family": "Wrench",
@@ -5316,16 +5316,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
@@ -5376,16 +5376,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
@@ -5451,16 +5451,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
         "anchorSize": [
           0.21553883,
           2.29999876,
           0.548638344
         ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8501636555"
       },
       "family": "Wrench",
@@ -5562,16 +5562,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
         "anchorSize": [
           0.400000006,
           3.849999905,
           0.400000006
         ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983650592"
       },
       "family": "Bat",
@@ -5697,16 +5697,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
         "anchorSize": [
           0.144665182,
           3.039668083,
           0.594120026
         ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983928996"
       },
       "family": "Rambo",
@@ -6615,17 +6615,17 @@
       "meshIds": [
         "8501636555"
       ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Wrench",
-      "kind": "appearance",
-      "textureID": "73802373376033",
       "surfaceAppearance": {
         "ColorMap": "73802373376033",
         "NormalMap": "78442972912417",
         "RoughnessMap": "131253216615104",
         "MetalnessMap": "107222122083647"
-      }
+      },
+      "available": true,
+      "removeSurfaceAppearance": true,
+      "kind": "appearance",
+      "textureID": "73802373376033",
+      "family": "Wrench"
     },
     "crowbar_cobaltpry": {
       "meshIds": [
@@ -6788,16 +6788,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
         "anchorSize": [
           0.21553883,
           2.29999876,
           0.548638344
         ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8501636555"
       },
       "family": "Wrench",
@@ -6838,6 +6838,15 @@
       }
     },
     "ithaca_hellfire": {
+      "kind": "variantModel",
+      "missingSurfaceFallback": {
+        "ColorMap": "120094510362818",
+        "NormalMap": "89491017367979",
+        "RoughnessMap": "131860023245181",
+        "MetalnessMap": "113748442311389"
+      },
+      "available": true,
+      "family": "Ithaca",
       "sourceMeshOverrides": {
         "121269318267478": {
           "textureID": "88337624827127",
@@ -6858,14 +6867,7 @@
           }
         }
       },
-      "missingSurfaceFallback": {
-        "ColorMap": "120094510362818",
-        "NormalMap": "89491017367979",
-        "RoughnessMap": "131860023245181",
-        "MetalnessMap": "113748442311389"
-      },
-      "available": true,
-      "family": "Ithaca",
+      "hidden": true,
       "modelData": {
         "anchorName": "WeaponHandle",
         "anchorScaleMode": "serializedAnchor",
@@ -7209,9 +7211,7 @@
             ]
           }
         ]
-      },
-      "hidden": true,
-      "kind": "variantModel"
+      }
     },
     "sks_digital": {
       "meshIds": [
@@ -7459,6 +7459,9 @@
         "8302678913",
         "8302677638"
       ],
+      "kind": "appearance",
+      "available": true,
+      "textureID": "128515937274103",
       "meshOverrides": {
         "6274428173": {
           "TextureID": "6274428273"
@@ -7470,11 +7473,8 @@
           "TextureID": ""
         }
       },
-      "available": true,
-      "family": "G17",
-      "kind": "appearance",
       "removeSurfaceAppearance": true,
-      "textureID": "128515937274103"
+      "family": "G17"
     },
     "sledgehammer_porcelain": {
       "meshIds": [
@@ -7536,16 +7536,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
         "anchorSize": [
           0.400000006,
           3.849999905,
           0.400000006
         ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983650592"
       },
       "family": "Bat",
@@ -7642,6 +7642,19 @@
       "removeSurfaceAppearance": true,
       "textureID": "93567459640660"
     },
+    "tec9_scarab": {
+      "meshIds": [
+        "8389619923",
+        "8389620604",
+        "8389621240"
+      ],
+      "removeSurfaceAppearance": true,
+      "available": true,
+      "family": "TEC-9",
+      "kind": "appearance",
+      "textureID": "90663887189883",
+      "displayName": "Scarab"
+    },
     "mare_frostecho": {
       "meshIds": [
         "8350209132",
@@ -7680,30 +7693,17 @@
       "meshIds": [
         "8501636555"
       ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Wrench",
-      "kind": "appearance",
-      "textureID": "14982816807",
       "surfaceAppearance": {
         "ColorMap": "14982816807",
         "NormalMap": "14982826845",
         "RoughnessMap": "14982824116",
         "MetalnessMap": "14982829131"
-      }
-    },
-    "tec9_scarab": {
-      "meshIds": [
-        "8389619923",
-        "8389620604",
-        "8389621240"
-      ],
-      "removeSurfaceAppearance": true,
+      },
       "available": true,
-      "family": "TEC-9",
+      "removeSurfaceAppearance": true,
       "kind": "appearance",
-      "textureID": "90663887189883",
-      "displayName": "Scarab"
+      "textureID": "14982816807",
+      "family": "Wrench"
     },
     "deagle_gold": {
       "meshIds": [
@@ -7786,16 +7786,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
         "anchorSize": [
           0.21553883,
           2.29999876,
           0.548638344
         ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8501636555"
       },
       "family": "Wrench",
@@ -7810,6 +7810,35 @@
       "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "122222905147597"
+      }
+    },
+    "metalbat_serpentine": {
+      "meshIds": [
+        "14982863200"
+      ],
+      "available": true,
+      "family": "Metal Bat",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15028976092",
+        "NormalMap": "14984233182",
+        "RoughnessMap": "14982860145",
+        "MetalnessMap": "14984232525"
+      },
+      "textureID": "15028975758"
+    },
+    "rambo_rimecarver": {
+      "meshIds": [
+        "14983928996"
+      ],
+      "available": true,
+      "family": "Rambo",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "130691379543412",
+        "NormalMap": "129286248438410",
+        "RoughnessMap": "108901175314678",
+        "MetalnessMap": "123670331740987"
       }
     },
     "mare_stallion": {
@@ -7827,34 +7856,6 @@
         "NormalMap": "13556462708",
         "RoughnessMap": "13556463568",
         "MetalnessMap": "13556461661"
-      }
-    },
-    "rambo_rimecarver": {
-      "meshIds": [
-        "14983928996"
-      ],
-      "available": true,
-      "family": "Rambo",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "130691379543412",
-        "NormalMap": "129286248438410",
-        "RoughnessMap": "108901175314678",
-        "MetalnessMap": "123670331740987"
-      }
-    },
-    "bat_testtube": {
-      "meshIds": [
-        "14983650592"
-      ],
-      "available": true,
-      "family": "Bat",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "87169085944045",
-        "NormalMap": "71110875253041",
-        "RoughnessMap": "130424019768221",
-        "MetalnessMap": "79233128855174"
       }
     },
     "mac10_blindspot": {
@@ -7883,6 +7884,20 @@
       "kind": "appearance",
       "removeSurfaceAppearance": true,
       "textureID": "140587371728541"
+    },
+    "bat_testtube": {
+      "meshIds": [
+        "14983650592"
+      ],
+      "available": true,
+      "family": "Bat",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "87169085944045",
+        "NormalMap": "71110875253041",
+        "RoughnessMap": "130424019768221",
+        "MetalnessMap": "79233128855174"
+      }
     },
     "tec9_liberty": {
       "meshIds": [
@@ -7928,6 +7943,20 @@
         "MetalnessMap": "15449261589"
       }
     },
+    "balisong_toothache": {
+      "meshIds": [
+        "14983725068",
+        "14983724475",
+        "14983718375",
+        "14983725628"
+      ],
+      "removeSurfaceAppearance": true,
+      "available": true,
+      "family": "Balisong",
+      "kind": "appearance",
+      "textureID": "77209600566423",
+      "displayName": "Toothache"
+    },
     "chainsaw_tealcoat": {
       "meshIds": [
         "14983349557",
@@ -7951,37 +7980,6 @@
         "RoughnessMap": "14983376126",
         "MetalnessMap": "14983373535"
       }
-    },
-    "balisong_toothache": {
-      "meshIds": [
-        "14983725068",
-        "14983724475",
-        "14983718375",
-        "14983725628"
-      ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Balisong",
-      "kind": "appearance",
-      "textureID": "77209600566423",
-      "displayName": "Toothache"
-    },
-    "baton_magicwand": {
-      "meshIds": [
-        "15449361446",
-        "15449361723",
-        "15449362005"
-      ],
-      "available": true,
-      "family": "Baton",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15447728720",
-        "NormalMap": "15447729066",
-        "RoughnessMap": "15447729349",
-        "MetalnessMap": "15447718358"
-      },
-      "textureID": "15447733301"
     },
     "fireaxe_tactical_rustic": {
       "available": true,
@@ -8028,16 +8026,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
@@ -8088,16 +8086,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
@@ -8163,6 +8161,40 @@
       },
       "textureID": "15998559023"
     },
+    "baton_magicwand": {
+      "meshIds": [
+        "15449361446",
+        "15449361723",
+        "15449362005"
+      ],
+      "available": true,
+      "family": "Baton",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15447728720",
+        "NormalMap": "15447729066",
+        "RoughnessMap": "15447729349",
+        "MetalnessMap": "15447718358"
+      },
+      "textureID": "15447733301"
+    },
+    "ump_lesion": {
+      "meshIds": [
+        "8604622147",
+        "8604623001",
+        "8604624774",
+        "8604634883"
+      ],
+      "available": true,
+      "family": "UMP",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15177221559",
+        "NormalMap": "15177222689",
+        "RoughnessMap": "15177223202",
+        "MetalnessMap": "15177222124"
+      }
+    },
     "chainsaw_runic": {
       "meshIds": [
         "14983349557",
@@ -8187,37 +8219,6 @@
         "MetalnessMap": "124391413731378"
       }
     },
-    "ump_lesion": {
-      "meshIds": [
-        "8604622147",
-        "8604623001",
-        "8604624774",
-        "8604634883"
-      ],
-      "available": true,
-      "family": "UMP",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15177221559",
-        "NormalMap": "15177222689",
-        "RoughnessMap": "15177223202",
-        "MetalnessMap": "15177222124"
-      }
-    },
-    "fireaxe_07gift": {
-      "meshIds": [
-        "14983469029"
-      ],
-      "available": true,
-      "family": "Fire Axe",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15695429682",
-        "NormalMap": "15695429360",
-        "RoughnessMap": "15695428821",
-        "MetalnessMap": "15695429036"
-      }
-    },
     "metalbat_teslacoil": {
       "meshIds": [
         "14982863200"
@@ -8233,16 +8234,30 @@
       "meshIds": [
         "8501636555"
       ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Wrench",
-      "kind": "appearance",
-      "textureID": "106834702047296",
       "surfaceAppearance": {
         "ColorMap": "106834702047296",
         "NormalMap": "91292796643310",
         "RoughnessMap": "100319708994798",
         "MetalnessMap": "131380169924203"
+      },
+      "available": true,
+      "removeSurfaceAppearance": true,
+      "kind": "appearance",
+      "textureID": "106834702047296",
+      "family": "Wrench"
+    },
+    "fireaxe_07gift": {
+      "meshIds": [
+        "14983469029"
+      ],
+      "available": true,
+      "family": "Fire Axe",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15695429682",
+        "NormalMap": "15695429360",
+        "RoughnessMap": "15695428821",
+        "MetalnessMap": "15695429036"
       }
     },
     "fireaxe_fireaxe": {
@@ -8259,39 +8274,18 @@
         "MetalnessMap": "333816720"
       }
     },
-    "tommy_mobster": {
+    "fireaxe_oak": {
       "meshIds": [
-        "8586560101",
-        "8586562504",
-        "8586563934"
+        "14983469029"
       ],
       "available": true,
-      "family": "Tommy",
+      "family": "Fire Axe",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13387532472",
-        "NormalMap": "13387534350",
-        "RoughnessMap": "13387535114",
-        "MetalnessMap": "13387533384"
+        "ColorMap": "14983464641",
+        "NormalMap": "14983466362",
+        "RoughnessMap": "14983471746"
       }
-    },
-    "fal_merlot": {
-      "meshIds": [
-        "8686470141",
-        "8686472580",
-        "8686476113",
-        "8686477616"
-      ],
-      "available": true,
-      "family": "FN-FAL",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "13566072355",
-        "NormalMap": "13566075780",
-        "RoughnessMap": "13566082947",
-        "MetalnessMap": "13566073596"
-      },
-      "textureID": "13566086660"
     },
     "metalbat_vibecheck": {
       "meshIds": [
@@ -8320,66 +8314,69 @@
       "removeSurfaceAppearance": true,
       "textureID": "16688046816"
     },
-    "shovel_sightings": {
+    "tommy_mobster": {
       "meshIds": [
-        "14983805568"
+        "8586560101",
+        "8586562504",
+        "8586563934"
       ],
       "available": true,
-      "family": "Shovel",
+      "family": "Tommy",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "15176959990",
-        "NormalMap": "15176959990",
-        "RoughnessMap": "15176959990",
-        "MetalnessMap": "15176959990"
+        "ColorMap": "13387532472",
+        "NormalMap": "13387534350",
+        "RoughnessMap": "13387535114",
+        "MetalnessMap": "13387533384"
       }
     },
-    "sawnoff_tarnishedholly": {
+    "bfg_belladonna": {
       "meshIds": [
-        "13702857957",
-        "13702858666",
-        "13702940602",
-        "6332444961",
-        "6332445788"
+        "9755222071",
+        "9755225438",
+        "9755226227",
+        "9755224381",
+        "9755223578"
       ],
+      "removeSurfaceAppearance": true,
       "available": true,
-      "family": "Sawed-Off",
+      "family": "BFG",
       "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "119729701797306",
-        "NormalMap": "74358800620679",
-        "RoughnessMap": "109090584925400",
-        "MetalnessMap": "73344913260731"
-      }
+      "textureID": "109871910270127",
+      "displayName": "Belladonna"
     },
-    "ithaca_decibel": {
+    "ithaca_blaze": {
       "meshIds": [
-        "8359602375",
-        "8359601953"
+        "8359601953",
+        "8359602375"
       ],
       "available": true,
       "family": "Ithaca",
       "kind": "appearance",
-      "removeSurfaceAppearance": true,
-      "textureID": "138059604870211"
+      "surfaceAppearance": {
+        "ColorMap": "13703922904",
+        "NormalMap": "13703924503",
+        "RoughnessMap": "13703925013",
+        "MetalnessMap": "13703923500"
+      }
     },
-    "ump_honeycomb": {
+    "fal_merlot": {
       "meshIds": [
-        "8604622147",
-        "8604623001",
-        "8604624774",
-        "8604634883"
+        "8686470141",
+        "8686472580",
+        "8686476113",
+        "8686477616"
       ],
       "available": true,
-      "family": "UMP",
+      "family": "FN-FAL",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13713087658",
-        "NormalMap": "13713089856",
-        "RoughnessMap": "13713092610",
-        "MetalnessMap": "13713088970"
+        "ColorMap": "13566072355",
+        "NormalMap": "13566075780",
+        "RoughnessMap": "13566082947",
+        "MetalnessMap": "13566073596"
       },
-      "textureID": "13713093970"
+      "textureID": "13566086660"
     },
     "m4a1_circuit": {
       "meshIds": [
@@ -8443,18 +8440,18 @@
           "TextureID": "100746349374007",
           "removeSurfaceAppearance": true
         },
-        "6381115369": {
+        "8373297178": {
+          "TextureID": "100746349374007",
           "removeSurfaceAppearance": true
         },
         "13703998357": {
           "TextureID": "100746349374007",
           "removeSurfaceAppearance": true
         },
-        "8373296137": {
-          "TextureID": "100746349374007",
+        "6381115369": {
           "removeSurfaceAppearance": true
         },
-        "8373297178": {
+        "8373296137": {
           "TextureID": "100746349374007",
           "removeSurfaceAppearance": true
         }
@@ -8478,77 +8475,36 @@
         "MetalnessMap": "15177198090"
       }
     },
-    "fireaxe_tactical_vanilla": {
-      "available": true,
-      "surfaceAppearance": {
-        "ColorMap": "14984254454",
-        "NormalMap": "14984254454",
-        "RoughnessMap": "14984254454",
-        "MetalnessMap": "14984254454"
-      },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "14984240287",
-            "textureId": "14984257142",
-            "relativeCFrame": [
-              0,
-              0.3887481689453125,
-              0.04481315612792969,
-              1,
-              0,
-              0,
-              0,
-              0.9963243007659912,
-              -0.08566257357597351,
-              0,
-              0.08566257357597351,
-              0.9963243007659912
-            ],
-            "name": "TacticalFireAxeMesh",
-            "className": "MeshPart",
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.162941113114357,
-              3.7923240661621094,
-              1.3506113290786743
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
-        "anchorSize": [
-          1.267835855,
-          3.592608929,
-          0.181230754
-        ],
-        "anchorSizeMeshId": "14983469029"
-      },
-      "family": "Fire Axe",
-      "kind": "modelSwap"
-    },
-    "fireaxe_oak": {
+    "shovel_sightings": {
       "meshIds": [
-        "14983469029"
+        "14983805568"
       ],
       "available": true,
-      "family": "Fire Axe",
+      "family": "Shovel",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "14983464641",
-        "NormalMap": "14983466362",
-        "RoughnessMap": "14983471746"
+        "ColorMap": "15176959990",
+        "NormalMap": "15176959990",
+        "RoughnessMap": "15176959990",
+        "MetalnessMap": "15176959990"
+      }
+    },
+    "sawnoff_tarnishedholly": {
+      "meshIds": [
+        "13702857957",
+        "13702858666",
+        "13702940602",
+        "6332444961",
+        "6332445788"
+      ],
+      "available": true,
+      "family": "Sawed-Off",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "119729701797306",
+        "NormalMap": "74358800620679",
+        "RoughnessMap": "109090584925400",
+        "MetalnessMap": "73344913260731"
       }
     },
     "aks_sharkbite": {
@@ -8590,39 +8546,35 @@
         "ColorMap": "84720894767609"
       }
     },
-    "metalbat_serpentine": {
+    "ithaca_decibel": {
       "meshIds": [
-        "14982863200"
+        "8359602375",
+        "8359601953"
       ],
       "available": true,
-      "family": "Metal Bat",
+      "family": "Ithaca",
       "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15028976092",
-        "NormalMap": "14984233182",
-        "RoughnessMap": "14982860145",
-        "MetalnessMap": "14984232525"
-      },
-      "textureID": "15028975758"
+      "removeSurfaceAppearance": true,
+      "textureID": "138059604870211"
     },
     "1911_lunar": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "89241722764611",
-      "available": true,
-      "family": "1911",
-      "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "89241722764611",
         "NormalMap": "134049999227378",
         "RoughnessMap": "115105637809053",
         "MetalnessMap": "86786102233769"
       },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "89241722764611",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
       "displayName": "Lunar"
     },
     "ithaca_reserve": {
@@ -8682,62 +8634,23 @@
         "MetalnessMap": "15014640798"
       }
     },
-    "bat_cricket_damascus": {
+    "ump_honeycomb": {
+      "meshIds": [
+        "8604622147",
+        "8604623001",
+        "8604624774",
+        "8604634883"
+      ],
       "available": true,
+      "family": "UMP",
+      "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "15449190167"
+        "ColorMap": "13713087658",
+        "NormalMap": "13713089856",
+        "RoughnessMap": "13713092610",
+        "MetalnessMap": "13713088970"
       },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "15447781718",
-            "textureId": "15449190167",
-            "relativeCFrame": [
-              0,
-              1.2505950927734375,
-              0.025715172290802002,
-              1,
-              0,
-              0,
-              0,
-              -0.9977436661720276,
-              0.06714078038930893,
-              0,
-              -0.06714078038930893,
-              -0.9977436661720276
-            ],
-            "name": "CricketBat",
-            "className": "MeshPart",
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.47661253809928894,
-              3.838672637939453,
-              0.41791751980781555
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
-        "anchorSize": [
-          0.400000006,
-          3.849999905,
-          0.400000006
-        ],
-        "anchorSizeMeshId": "14983650592"
-      },
-      "family": "Bat",
-      "kind": "modelSwap"
+      "textureID": "13713093970"
     },
     "chainsaw_rip": {
       "meshIds": [
@@ -8763,20 +8676,65 @@
         "MetalnessMap": "15177357345"
       }
     },
-    "bfg_belladonna": {
-      "meshIds": [
-        "9755222071",
-        "9755225438",
-        "9755226227",
-        "9755224381",
-        "9755223578"
-      ],
-      "removeSurfaceAppearance": true,
+    "fireaxe_tactical_vanilla": {
       "available": true,
-      "family": "BFG",
-      "kind": "appearance",
-      "textureID": "109871910270127",
-      "displayName": "Belladonna"
+      "surfaceAppearance": {
+        "ColorMap": "14984254454",
+        "NormalMap": "14984254454",
+        "RoughnessMap": "14984254454",
+        "MetalnessMap": "14984254454"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "14984240287",
+            "textureId": "14984257142",
+            "relativeCFrame": [
+              0,
+              0.3887481689453125,
+              0.04481315612792969,
+              1,
+              0,
+              0,
+              0,
+              0.9963243007659912,
+              -0.08566257357597351,
+              0,
+              0.08566257357597351,
+              0.9963243007659912
+            ],
+            "name": "TacticalFireAxeMesh",
+            "className": "MeshPart",
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.162941113114357,
+              3.7923240661621094,
+              1.3506113290786743
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          1.267835855,
+          3.592608929,
+          0.181230754
+        ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "14983469029"
+      },
+      "family": "Fire Axe",
+      "kind": "modelSwap"
     },
     "g17_photon": {
       "meshIds": [
@@ -8798,101 +8756,20 @@
         "MetalnessMap": "84983506281187"
       }
     },
-    "g17_sage": {
+    "mac10_urbandispatch": {
       "meshIds": [
-        "6274428173",
-        "9414872498",
-        "9414873706",
-        "9414874537",
-        "9414875942",
-        "9414880423",
-        "9414883937"
+        "8358093050",
+        "8358094024",
+        "8358094656"
       ],
       "available": true,
-      "family": "G17",
+      "family": "MAC-10",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "10898771076",
-        "NormalMap": "10898799572",
-        "RoughnessMap": "10898801144",
-        "MetalnessMap": "10898797751"
-      },
-      "textureID": "10898774042"
-    },
-    "scarh_gridlines": {
-      "meshIds": [
-        "13030911835",
-        "13030913085",
-        "13030916224",
-        "13030918901",
-        "13030921643",
-        "13030922444"
-      ],
-      "available": true,
-      "family": "SCAR-H",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "16010525894",
-        "NormalMap": "16010528537",
-        "RoughnessMap": "16010527352",
-        "MetalnessMap": "16010526167"
-      },
-      "textureID": "16010528228"
-    },
-    "metalbat_candycorn": {
-      "meshIds": [
-        "14982863200"
-      ],
-      "available": true,
-      "family": "Metal Bat",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15184161486",
-        "NormalMap": "15184164333",
-        "RoughnessMap": "15184165386",
-        "MetalnessMap": "15184163405"
-      }
-    },
-    "rambo_cocoa": {
-      "meshIds": [
-        "14983928996"
-      ],
-      "available": true,
-      "family": "Rambo",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15449241079",
-        "NormalMap": "15449240418",
-        "RoughnessMap": "15449240082",
-        "MetalnessMap": "15449240082"
-      }
-    },
-    "bat_spiffle": {
-      "meshIds": [
-        "14983650592"
-      ],
-      "available": true,
-      "family": "Bat",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15445298336",
-        "NormalMap": "15445297796",
-        "RoughnessMap": "15445297364",
-        "MetalnessMap": "15445297485"
-      }
-    },
-    "bayonet_paintsplatter": {
-      "meshIds": [
-        "14982950107"
-      ],
-      "available": true,
-      "family": "Bayonet",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15710701266",
-        "NormalMap": "15710700578",
-        "RoughnessMap": "15710700326",
-        "MetalnessMap": "15710700578"
+        "ColorMap": "15998654861",
+        "NormalMap": "15998654190",
+        "RoughnessMap": "15998651198",
+        "MetalnessMap": "15998654481"
       }
     },
     "mp7_cryogen": {
@@ -10815,6 +10692,162 @@
         ]
       }
     },
+    "metalbat_candycorn": {
+      "meshIds": [
+        "14982863200"
+      ],
+      "available": true,
+      "family": "Metal Bat",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15184161486",
+        "NormalMap": "15184164333",
+        "RoughnessMap": "15184165386",
+        "MetalnessMap": "15184163405"
+      }
+    },
+    "bat_cricket_damascus": {
+      "available": true,
+      "surfaceAppearance": {
+        "ColorMap": "15449190167"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "15447781718",
+            "textureId": "15449190167",
+            "relativeCFrame": [
+              0,
+              1.2505950927734375,
+              0.025715172290802002,
+              1,
+              0,
+              0,
+              0,
+              -0.9977436661720276,
+              0.06714078038930893,
+              0,
+              -0.06714078038930893,
+              -0.9977436661720276
+            ],
+            "name": "CricketBat",
+            "className": "MeshPart",
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.47661253809928894,
+              3.838672637939453,
+              0.41791751980781555
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          0.400000006,
+          3.849999905,
+          0.400000006
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "14983650592"
+      },
+      "family": "Bat",
+      "kind": "modelSwap"
+    },
+    "bat_spiffle": {
+      "meshIds": [
+        "14983650592"
+      ],
+      "available": true,
+      "family": "Bat",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15445298336",
+        "NormalMap": "15445297796",
+        "RoughnessMap": "15445297364",
+        "MetalnessMap": "15445297485"
+      }
+    },
+    "bayonet_paintsplatter": {
+      "meshIds": [
+        "14982950107"
+      ],
+      "available": true,
+      "family": "Bayonet",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15710701266",
+        "NormalMap": "15710700578",
+        "RoughnessMap": "15710700326",
+        "MetalnessMap": "15710700578"
+      }
+    },
+    "bat_cricket_bluegem": {
+      "available": true,
+      "surfaceAppearance": {
+        "ColorMap": "15449171966"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "15447781718",
+            "textureId": "15449171966",
+            "relativeCFrame": [
+              0,
+              1.2505950927734375,
+              0.025715172290802002,
+              1,
+              0,
+              0,
+              0,
+              -0.9977436661720276,
+              0.06714078038930893,
+              0,
+              -0.06714078038930893,
+              -0.9977436661720276
+            ],
+            "name": "CricketBat",
+            "className": "MeshPart",
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.47661253809928894,
+              3.838672637939453,
+              0.41791751980781555
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          0.400000006,
+          3.849999905,
+          0.400000006
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "14983650592"
+      },
+      "family": "Bat",
+      "kind": "modelSwap"
+    },
     "shovel_oliveworn": {
       "meshIds": [
         "14983805568"
@@ -10829,21 +10862,26 @@
         "MetalnessMap": "16688312841"
       }
     },
-    "sshorty_steel": {
+    "g17_sage": {
       "meshIds": [
-        "8369736984",
-        "8369737655",
-        "8369738413"
+        "6274428173",
+        "9414872498",
+        "9414873706",
+        "9414874537",
+        "9414875942",
+        "9414880423",
+        "9414883937"
       ],
       "available": true,
-      "family": "Super-Shorty",
+      "family": "G17",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13394161570",
-        "NormalMap": "13388284123",
-        "RoughnessMap": "13388283285",
-        "MetalnessMap": "13388284878"
-      }
+        "ColorMap": "10898771076",
+        "NormalMap": "10898799572",
+        "RoughnessMap": "10898801144",
+        "MetalnessMap": "10898797751"
+      },
+      "textureID": "10898774042"
     },
     "beretta_moss": {
       "meshIds": [
@@ -10925,7 +10963,7 @@
         "MetalnessMap": "132650948591488"
       }
     },
-    "rambo_scorched": {
+    "rambo_cocoa": {
       "meshIds": [
         "14983928996"
       ],
@@ -10933,10 +10971,10 @@
       "family": "Rambo",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "18335129668",
-        "NormalMap": "18335129668",
-        "RoughnessMap": "18335129668",
-        "MetalnessMap": "18335129668"
+        "ColorMap": "15449241079",
+        "NormalMap": "15449240418",
+        "RoughnessMap": "15449240082",
+        "MetalnessMap": "15449240082"
       }
     },
     "taiga_icicle": {
@@ -10975,146 +11013,61 @@
       "displayName": "Cabin Fever"
     },
     "sledgehammer_mjolnir": {
+      "meshIds": [
+        "17436021285",
+        "17436021323"
+      ],
       "available": true,
       "family": "Sledgehammer",
-      "modelData": {
-        "anchorName": "Handle",
-        "anchorMode": "meshId",
-        "anchorSizeName": "Handle",
-        "anchorMeshId": "15447603217",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorSize": [
-          0.5360000133514404,
-          4.199999809265137,
-          1.2319999933242798
-        ],
-        "anchorSizeMeshId": "15447603217",
-        "parts": [
-          {
-            "reflectance": 0,
-            "meshSize": [
-              0.5772262215614319,
-              4.436943054199219,
-              1.2683117389678955
-            ],
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "17436021285",
-            "textureId": "17433687816",
-            "surfaceAppearance": {
-              "MetalnessMap": "17433687516",
-              "NormalMap": "17433688494",
-              "RoughnessMap": "17433689102",
-              "AlphaMode": "Overlay",
-              "ColorMap": "17433687370"
-            },
-            "relativeCFrame": [
-              -0.0016639232635498047,
-              -1.3480977941071615e-05,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "name": "MjolnirMesh",
-            "className": "MeshPart",
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.5772262215614319,
-              4.436943054199219,
-              1.2683117389678955
-            ]
-          },
-          {
-            "reflectance": 0,
-            "meshSize": [
-              0.581777811050415,
-              0.5785236358642578,
-              1.2453861236572266
-            ],
-            "color": [
-              0.1764705926179886,
-              0.4901960790157318,
-              1
-            ],
-            "meshId": "17436021323",
-            "relativeCFrame": [
-              0,
-              1.8761059045791626,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "name": "MjolnirRunes",
-            "className": "MeshPart",
-            "transparency": 1,
-            "material": "Neon",
-            "castShadow": false,
-            "size": [
-              0.5887591242790222,
-              0.5854659080505371,
-              1.2603306770324707
-            ]
+      "kind": "appearance",
+      "meshOverrides": {
+        "17436021285": {
+          "TextureID": "17433687816",
+          "surfaceAppearance": {
+            "MetalnessMap": "17433687516",
+            "NormalMap": "17433688494",
+            "RoughnessMap": "17433689102",
+            "ColorMap": "17433687370",
+            "AlphaMode": "Overlay"
           }
-        ]
+        }
       },
-      "kind": "modelSwap",
       "displayName": "Mjolnir"
     },
-    "g17_night": {
+    "scarh_gridlines": {
       "meshIds": [
-        "6274428173",
-        "9414872498",
-        "9414873706",
-        "9414874537",
-        "9414875942",
-        "9414880423",
-        "9414883937"
+        "13030911835",
+        "13030913085",
+        "13030916224",
+        "13030918901",
+        "13030921643",
+        "13030922444"
       ],
       "available": true,
-      "family": "G17",
+      "family": "SCAR-H",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "10899178487",
-        "NormalMap": "10899190543",
-        "RoughnessMap": "10899191886",
-        "MetalnessMap": "10899187519"
+        "ColorMap": "16010525894",
+        "NormalMap": "16010528537",
+        "RoughnessMap": "16010527352",
+        "MetalnessMap": "16010526167"
       },
-      "textureID": "10899181873"
+      "textureID": "16010528228"
     },
-    "mac10_urbandispatch": {
+    "sshorty_steel": {
       "meshIds": [
-        "8358093050",
-        "8358094024",
-        "8358094656"
+        "8369736984",
+        "8369737655",
+        "8369738413"
       ],
       "available": true,
-      "family": "MAC-10",
+      "family": "Super-Shorty",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "15998654861",
-        "NormalMap": "15998654190",
-        "RoughnessMap": "15998651198",
-        "MetalnessMap": "15998654481"
+        "ColorMap": "13394161570",
+        "NormalMap": "13388284123",
+        "RoughnessMap": "13388283285",
+        "MetalnessMap": "13388284878"
       }
     },
     "sawnoff_webs": {
@@ -11135,18 +11088,18 @@
         "MetalnessMap": "15177076142"
       }
     },
-    "taiga_thornslash": {
+    "rambo_scorched": {
       "meshIds": [
-        "14982925911"
+        "14983928996"
       ],
       "available": true,
-      "family": "Taiga",
+      "family": "Rambo",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "16355282883",
-        "NormalMap": "16355282883",
-        "RoughnessMap": "16355282883",
-        "MetalnessMap": "16355282883"
+        "ColorMap": "18335129668",
+        "NormalMap": "18335129668",
+        "RoughnessMap": "18335129668",
+        "MetalnessMap": "18335129668"
       }
     },
     "machete_zk_blackpearl": {
@@ -11194,97 +11147,59 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
       "kind": "modelSwap"
     },
-    "bat_cricket_vanilla": {
-      "available": true,
-      "surfaceAppearance": {
-        "ColorMap": "15449203020"
-      },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "15447781718",
-            "textureId": "15449203020",
-            "relativeCFrame": [
-              0,
-              1.2505950927734375,
-              0.025715172290802002,
-              1,
-              0,
-              0,
-              0,
-              -0.9977436661720276,
-              0.06714078038930893,
-              0,
-              -0.06714078038930893,
-              -0.9977436661720276
-            ],
-            "name": "CricketBat",
-            "className": "MeshPart",
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.47661253809928894,
-              3.838672637939453,
-              0.41791751980781555
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
-        "anchorSize": [
-          0.400000006,
-          3.849999905,
-          0.400000006
-        ],
-        "anchorSizeMeshId": "14983650592"
-      },
-      "family": "Bat",
-      "kind": "modelSwap"
-    },
-    "1911_hex": {
-      "removeSurfaceAppearance": true,
+    "g17_night": {
       "meshIds": [
-        "8969974903",
-        "8969972509",
-        "8969980449",
-        "8969981592"
+        "6274428173",
+        "9414872498",
+        "9414873706",
+        "9414874537",
+        "9414875942",
+        "9414880423",
+        "9414883937"
       ],
-      "surfaceAppearance": {
-        "ColorMap": "105246209168906",
-        "NormalMap": "130524496334543",
-        "RoughnessMap": "98448439890942",
-        "MetalnessMap": "138681151226364"
-      },
       "available": true,
-      "family": "1911",
+      "family": "G17",
       "kind": "appearance",
-      "textureID": "105246209168906",
-      "displayName": "Hex"
+      "surfaceAppearance": {
+        "ColorMap": "10899178487",
+        "NormalMap": "10899190543",
+        "RoughnessMap": "10899191886",
+        "MetalnessMap": "10899187519"
+      },
+      "textureID": "10899181873"
+    },
+    "sawnoff_gold": {
+      "meshIds": [
+        "13702857957",
+        "13702858666",
+        "13702940602",
+        "6332444961",
+        "6332445788"
+      ],
+      "available": true,
+      "family": "Sawed-Off",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "13714456145",
+        "NormalMap": "13702871512",
+        "RoughnessMap": "13702872174",
+        "MetalnessMap": "13702869725"
+      }
     },
     "aks_radiance": {
       "available": true,
@@ -12116,7 +12031,27 @@
         ]
       }
     },
-    "ithaca_blaze": {
+    "1911_hex": {
+      "textureID": "105246209168906",
+      "meshIds": [
+        "8969974903",
+        "8969972509",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "surfaceAppearance": {
+        "ColorMap": "105246209168906",
+        "NormalMap": "130524496334543",
+        "RoughnessMap": "98448439890942",
+        "MetalnessMap": "138681151226364"
+      },
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
+      "displayName": "Hex"
+    },
+    "ithaca_supernatural": {
       "meshIds": [
         "8359601953",
         "8359602375"
@@ -12125,111 +12060,44 @@
       "family": "Ithaca",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13703922904",
-        "NormalMap": "13703924503",
-        "RoughnessMap": "13703925013",
-        "MetalnessMap": "13703923500"
+        "ColorMap": "15183699872",
+        "NormalMap": "15183343972",
+        "RoughnessMap": "15183332008",
+        "MetalnessMap": "15183341850"
       }
     },
-    "m4a1_tiles": {
+    "taiga_thornslash": {
       "meshIds": [
-        "7193104144",
-        "8622485949",
-        "8622487555",
-        "8622488370",
-        "8622489339",
-        "8622491702",
-        "8622492611",
-        "8622493728"
+        "14982925911"
       ],
       "available": true,
-      "family": "M4A1",
+      "family": "Taiga",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13387870685",
-        "NormalMap": "13387874528",
-        "RoughnessMap": "13387875337",
-        "MetalnessMap": "13387873917"
+        "ColorMap": "16355282883",
+        "NormalMap": "16355282883",
+        "RoughnessMap": "16355282883",
+        "MetalnessMap": "16355282883"
       }
-    },
-    "rambo_bowie_olivedrift": {
-      "available": true,
-      "surfaceAppearance": {
-        "ColorMap": "16258877836",
-        "NormalMap": "16258878231",
-        "RoughnessMap": "16258878797",
-        "MetalnessMap": "16258878519"
-      },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "16258743321",
-            "textureId": "16268376667",
-            "relativeCFrame": [
-              -0.0004882809880655259,
-              0.7966995239257812,
-              0.008789061568677425,
-              1,
-              0,
-              0,
-              0,
-              -0.01510592456907034,
-              -0.9998859167098999,
-              0,
-              0.9998859167098999,
-              -0.01510592456907034
-            ],
-            "name": "BowieMesh",
-            "className": "MeshPart",
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.193587526679039,
-              0.6799337863922119,
-              3.4810802936553955
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
-        "anchorSize": [
-          0.144665182,
-          3.039668083,
-          0.594120026
-        ],
-        "anchorSizeMeshId": "14983928996"
-      },
-      "family": "Rambo",
-      "kind": "modelSwap"
     },
     "1911_unity": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "18149757669",
-      "available": true,
-      "family": "1911",
-      "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "18149757669",
         "NormalMap": "18149758744",
         "RoughnessMap": "18149759253",
         "MetalnessMap": "18149757944"
       },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "18149757669",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
       "displayName": "Unity"
     },
     "m4a1_c_sm": {
@@ -13437,52 +13305,98 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
         "anchorSize": [
           0.21553883,
           2.29999876,
           0.548638344
         ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8501636555"
       },
       "family": "Wrench",
       "kind": "modelSwap"
     },
-    "ump_burntumber": {
+    "uzi_smiley": {
       "meshIds": [
-        "8604622147",
-        "8604623001",
-        "8604624774",
-        "8604634883"
+        "8417351591",
+        "8417353134",
+        "8417354151",
+        "8417355116"
       ],
       "available": true,
-      "family": "UMP",
+      "family": "Uzi",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13842574571",
-        "NormalMap": "13841561295",
-        "RoughnessMap": "13713092610",
-        "MetalnessMap": "13841560451"
-      }
-    },
-    "bat_wool_blend": {
-      "meshIds": [
-        "14983650592"
-      ],
-      "meshOverrides": {
-        "14983650592": {
-          "removeSurfaceAppearance": true
-        }
+        "ColorMap": "13841666943",
+        "NormalMap": "13841669834",
+        "RoughnessMap": "13715505740",
+        "MetalnessMap": "13841669024"
       },
+      "textureID": "13841671610"
+    },
+    "rambo_bowie_olivedrift": {
       "available": true,
-      "family": "Bat",
-      "kind": "appearance",
-      "textureID": "94064104957572",
-      "displayName": "Wool Blend"
+      "surfaceAppearance": {
+        "ColorMap": "16258877836",
+        "NormalMap": "16258878231",
+        "RoughnessMap": "16258878797",
+        "MetalnessMap": "16258878519"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "16258743321",
+            "textureId": "16268376667",
+            "relativeCFrame": [
+              -0.0004882809880655259,
+              0.7966995239257812,
+              0.008789061568677425,
+              1,
+              0,
+              0,
+              0,
+              -0.01510592456907034,
+              -0.9998859167098999,
+              0,
+              0.9998859167098999,
+              -0.01510592456907034
+            ],
+            "name": "BowieMesh",
+            "className": "MeshPart",
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.193587526679039,
+              0.6799337863922119,
+              3.4810802936553955
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          0.144665182,
+          3.039668083,
+          0.594120026
+        ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "14983928996"
+      },
+      "family": "Rambo",
+      "kind": "modelSwap"
     },
     "m4a1_patriot": {
       "meshIds": [
@@ -13505,6 +13419,27 @@
         "MetalnessMap": "13945986111"
       }
     },
+    "m4a1_tiles": {
+      "meshIds": [
+        "7193104144",
+        "8622485949",
+        "8622487555",
+        "8622488370",
+        "8622489339",
+        "8622491702",
+        "8622492611",
+        "8622493728"
+      ],
+      "available": true,
+      "family": "M4A1",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "13387870685",
+        "NormalMap": "13387874528",
+        "RoughnessMap": "13387875337",
+        "MetalnessMap": "13387873917"
+      }
+    },
     "mac10_freedom": {
       "meshIds": [
         "8358093050",
@@ -13521,84 +13456,20 @@
         "MetalnessMap": "13935273127"
       }
     },
-    "wrench_hammer_emerald": {
-      "available": true,
-      "surfaceAppearance": {
-        "ColorMap": "15448075670"
-      },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "14984283674",
-            "textureId": "15448075670",
-            "className": "MeshPart",
-            "relativeCFrame": [
-              0,
-              0.466827392578125,
-              -0.0004882809880655259,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "name": "HammerMesh",
-            "meshSize": [
-              6.394526482,
-              50,
-              21.56420517
-            ],
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.29106515645980835,
-              2.2758941650390625,
-              0.9815569519996643
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
-        "anchorSize": [
-          0.21553883,
-          2.29999876,
-          0.548638344
-        ],
-        "anchorSizeMeshId": "8501636555"
-      },
-      "family": "Wrench",
-      "kind": "modelSwap"
-    },
-    "sks_paragon": {
+    "bat_wool_blend": {
       "meshIds": [
-        "9276258448",
-        "9276260237",
-        "9276261078",
-        "9276261670"
+        "14983650592"
       ],
+      "meshOverrides": {
+        "14983650592": {
+          "removeSurfaceAppearance": true
+        }
+      },
       "available": true,
-      "family": "SKS",
+      "family": "Bat",
       "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15998710430",
-        "NormalMap": "15998710186",
-        "RoughnessMap": "15998707527",
-        "MetalnessMap": "15998710842"
-      }
+      "textureID": "94064104957572",
+      "displayName": "Wool Blend"
     },
     "chainsaw_07_express": {
       "meshIds": [
@@ -13677,56 +13548,94 @@
         "8311210731",
         "8311211346"
       ],
+      "family": "Beretta",
+      "available": true,
       "surfaceAppearance": {
         "ColorMap": "13704088639",
         "NormalMap": "13387589539",
         "RoughnessMap": "13387590166",
         "MetalnessMap": "13387588930"
       },
-      "available": true,
-      "family": "Beretta",
+      "kind": "appearance",
+      "textureID": "13704090301",
       "meshOverrides": {
         "6274428173": {
           "TextureID": "6274428273"
         }
-      },
-      "textureID": "13704090301",
-      "kind": "appearance"
-    },
-    "ithaca_supernatural": {
-      "meshIds": [
-        "8359601953",
-        "8359602375"
-      ],
-      "available": true,
-      "family": "Ithaca",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15183699872",
-        "NormalMap": "15183343972",
-        "RoughnessMap": "15183332008",
-        "MetalnessMap": "15183341850"
       }
     },
-    "1911_oldglory": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "13948805827",
+    "wrench_hammer_emerald": {
       "available": true,
-      "family": "1911",
+      "surfaceAppearance": {
+        "ColorMap": "15448075670"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "14984283674",
+            "textureId": "15448075670",
+            "className": "MeshPart",
+            "relativeCFrame": [
+              0,
+              0.466827392578125,
+              -0.0004882809880655259,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "name": "HammerMesh",
+            "meshSize": [
+              6.394526482,
+              50,
+              21.56420517
+            ],
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.29106515645980835,
+              2.2758941650390625,
+              0.9815569519996643
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          0.21553883,
+          2.29999876,
+          0.548638344
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "8501636555"
+      },
+      "family": "Wrench",
+      "kind": "modelSwap"
+    },
+    "katana_yuletide": {
+      "meshIds": [
+        "14983759008"
+      ],
+      "available": true,
+      "family": "Katana",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13948805827",
-        "NormalMap": "13948291596",
-        "RoughnessMap": "13948321939",
-        "MetalnessMap": "13948290980"
-      },
-      "displayName": "Old Glory"
+        "ColorMap": "78387945331940"
+      }
     },
     "shovel_xray": {
       "meshIds": [
@@ -13792,36 +13701,85 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
         "anchorSize": [
           0.21553883,
           2.29999876,
           0.548638344
         ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8501636555"
       },
       "family": "Wrench",
       "kind": "modelSwap"
     },
-    "tec9_diner": {
-      "meshIds": [
-        "8389619923",
-        "8389620604",
-        "8389621240"
-      ],
+    "wrench_hammer_blackpearl": {
       "available": true,
-      "family": "TEC-9",
-      "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13712979305",
-        "NormalMap": "13703915693",
-        "RoughnessMap": "13712990125",
-        "MetalnessMap": "13712980107"
-      }
+        "ColorMap": "15448169397",
+        "NormalMap": "15448168244",
+        "RoughnessMap": "15448167489",
+        "MetalnessMap": "15448168699"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "14984283674",
+            "textureId": "15448181005",
+            "className": "MeshPart",
+            "relativeCFrame": [
+              0,
+              0.466827392578125,
+              -0.0004882809880655259,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "name": "HammerMesh",
+            "meshSize": [
+              6.394526482,
+              50,
+              21.56420517
+            ],
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.29106515645980835,
+              2.2758941650390625,
+              0.9815569519996643
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          0.21553883,
+          2.29999876,
+          0.548638344
+        ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "8501636555"
+      },
+      "family": "Wrench",
+      "kind": "modelSwap"
     },
     "rpg7_gold": {
       "meshIds": [
@@ -13900,6 +13858,24 @@
       },
       "textureID": "10898479150"
     },
+    "beretta_digital": {
+      "meshIds": [
+        "6274428173",
+        "8311208397",
+        "8311209510",
+        "8311210731",
+        "8311211346"
+      ],
+      "available": true,
+      "family": "Beretta",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "9341791793",
+        "NormalMap": "9341794310",
+        "RoughnessMap": "9341794971",
+        "MetalnessMap": "9341793470"
+      }
+    },
     "tommy_leatherworks": {
       "meshIds": [
         "8586560101",
@@ -13934,6 +13910,31 @@
         "RoughnessMap": "13404161300",
         "MetalnessMap": "13404142924"
       }
+    },
+    "shovel_digitaldigger": {
+      "meshIds": [
+        "14983805568"
+      ],
+      "available": true,
+      "family": "Shovel",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "124031928584203",
+        "NormalMap": "101223375010206",
+        "RoughnessMap": "120693615960684",
+        "MetalnessMap": "101851413809122"
+      }
+    },
+    "katana_wasabi": {
+      "meshIds": [
+        "14983759008",
+        "8501367185"
+      ],
+      "available": true,
+      "family": "Katana",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
+      "textureID": "118115925402588"
     },
     "rambo_bowie_emerald": {
       "available": true,
@@ -13977,45 +13978,67 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
         "anchorSize": [
           0.144665182,
           3.039668083,
           0.594120026
         ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983928996"
       },
       "family": "Rambo",
       "kind": "modelSwap"
     },
-    "shovel_digitaldigger": {
+    "rambo_st1tch": {
       "meshIds": [
-        "14983805568"
+        "14983928996"
       ],
       "available": true,
-      "family": "Shovel",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "124031928584203",
-        "NormalMap": "101223375010206",
-        "RoughnessMap": "120693615960684",
-        "MetalnessMap": "101851413809122"
-      }
-    },
-    "katana_wasabi": {
-      "meshIds": [
-        "14983759008",
-        "8501367185"
-      ],
-      "available": true,
-      "family": "Katana",
+      "family": "Rambo",
       "kind": "appearance",
       "removeSurfaceAppearance": true,
-      "textureID": "118115925402588"
+      "textureID": "122999829054918"
+    },
+    "tec9_cottoncloud": {
+      "meshIds": [
+        "8389619923",
+        "8389620604",
+        "8389621240"
+      ],
+      "available": true,
+      "family": "TEC-9",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15998726079",
+        "NormalMap": "15998726484",
+        "RoughnessMap": "15998726721",
+        "MetalnessMap": "15998723939"
+      }
+    },
+    "chainsaw_frostysrevenge": {
+      "meshIds": [
+        "14983349557",
+        "14983385267",
+        "14983386243",
+        "14983387157",
+        "14983387851",
+        "14983389607",
+        "14983390935",
+        "14983422513",
+        "14983424521",
+        "14983425394",
+        "14983425931"
+      ],
+      "available": true,
+      "family": "Chainsaw",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "108135882535629"
+      }
     },
     "machete_zk_vanilla": {
       "available": true,
@@ -14062,30 +14085,20 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
       "kind": "modelSwap"
-    },
-    "rambo_st1tch": {
-      "meshIds": [
-        "14983928996"
-      ],
-      "available": true,
-      "family": "Rambo",
-      "kind": "appearance",
-      "removeSurfaceAppearance": true,
-      "textureID": "122999829054918"
     },
     "m4a1_subzero": {
       "available": true,
@@ -15319,58 +15332,6 @@
         ]
       }
     },
-    "chainsaw_frostysrevenge": {
-      "meshIds": [
-        "14983349557",
-        "14983385267",
-        "14983386243",
-        "14983387157",
-        "14983387851",
-        "14983389607",
-        "14983390935",
-        "14983422513",
-        "14983424521",
-        "14983425394",
-        "14983425931"
-      ],
-      "available": true,
-      "family": "Chainsaw",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "108135882535629"
-      }
-    },
-    "mac10_sunrise": {
-      "meshIds": [
-        "8358093050",
-        "8358094024",
-        "8358094656"
-      ],
-      "available": true,
-      "family": "MAC-10",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "13387823798",
-        "NormalMap": "13387827028",
-        "RoughnessMap": "13387824789",
-        "MetalnessMap": "13387826008"
-      }
-    },
-    "machete_tix": {
-      "meshIds": [
-        "14984016481"
-      ],
-      "available": true,
-      "family": "Machete",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15445250012",
-        "NormalMap": "15445249651",
-        "RoughnessMap": "15445249450",
-        "MetalnessMap": "15445249794"
-      },
-      "textureID": "15445249285"
-    },
     "magnum_carrion": {
       "meshIds": [
         "8379179282",
@@ -15426,6 +15387,37 @@
       },
       "displayName": "Pixel Frost"
     },
+    "mac10_sunrise": {
+      "meshIds": [
+        "8358093050",
+        "8358094024",
+        "8358094656"
+      ],
+      "available": true,
+      "family": "MAC-10",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "13387823798",
+        "NormalMap": "13387827028",
+        "RoughnessMap": "13387824789",
+        "MetalnessMap": "13387826008"
+      }
+    },
+    "machete_tix": {
+      "meshIds": [
+        "14984016481"
+      ],
+      "available": true,
+      "family": "Machete",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15445250012",
+        "NormalMap": "15445249651",
+        "RoughnessMap": "15445249450",
+        "MetalnessMap": "15445249794"
+      },
+      "textureID": "15445249285"
+    },
     "fireaxe_jaws": {
       "meshIds": [
         "14983469029"
@@ -15439,35 +15431,6 @@
         "RoughnessMap": "15450298061",
         "MetalnessMap": "15450298915"
       }
-    },
-    "machete_wallwriter": {
-      "meshIds": [
-        "14984016481"
-      ],
-      "available": true,
-      "family": "Machete",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "16688357511",
-        "NormalMap": "16688359032",
-        "RoughnessMap": "16688359499",
-        "MetalnessMap": "16688357868"
-      }
-    },
-    "katana_voidedge": {
-      "meshIds": [
-        "14983759008"
-      ],
-      "available": true,
-      "family": "Katana",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15012855048",
-        "NormalMap": "15012854439",
-        "RoughnessMap": "15012854262",
-        "MetalnessMap": "15012854848"
-      },
-      "multiAppearanceNeedsReview": true
     },
     "machete_zk_damascus": {
       "available": true,
@@ -15514,22 +15477,186 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
       "kind": "modelSwap"
     },
+    "machete_wallwriter": {
+      "meshIds": [
+        "14984016481"
+      ],
+      "available": true,
+      "family": "Machete",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "16688357511",
+        "NormalMap": "16688359032",
+        "RoughnessMap": "16688359499",
+        "MetalnessMap": "16688357868"
+      }
+    },
+    "machete_zk_bluegem": {
+      "available": true,
+      "surfaceAppearance": {
+        "ColorMap": "15039202907",
+        "NormalMap": "15039202907",
+        "RoughnessMap": "15039202907",
+        "MetalnessMap": "15039202907"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "15028992503",
+            "textureId": "15039202907",
+            "relativeCFrame": [
+              0,
+              1.4320831298828125,
+              0.00830078125,
+              1,
+              0,
+              0,
+              0,
+              -0.03229844570159912,
+              -0.9994783401489258,
+              0,
+              0.9994783401489258,
+              -0.03229844570159912
+            ],
+            "name": "ZKKnifeMesh",
+            "className": "MeshPart",
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.06279298663139343,
+              0.6775438189506531,
+              4.012657165527344
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          0.107388943,
+          3.62446475,
+          0.456067443
+        ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "14984016481"
+      },
+      "family": "Machete",
+      "kind": "modelSwap"
+    },
+    "chainsaw_chromatic": {
+      "meshIds": [
+        "14983349557",
+        "14983385267",
+        "14983386243",
+        "14983387157",
+        "14983387851",
+        "14983389607",
+        "14983390935",
+        "14983422513",
+        "14983424521",
+        "14983425394",
+        "14983425931"
+      ],
+      "available": true,
+      "family": "Chainsaw",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "16688109289",
+        "NormalMap": "16688110436",
+        "RoughnessMap": "16688110918",
+        "MetalnessMap": "16688109691"
+      }
+    },
+    "magnum_inferno": {
+      "meshIds": [
+        "6338511107",
+        "8379177333",
+        "8379178521",
+        "8379179282"
+      ],
+      "available": true,
+      "family": "Magnum",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "13565647644",
+        "NormalMap": "13565652460",
+        "RoughnessMap": "13565654437",
+        "MetalnessMap": "13565650923"
+      },
+      "multiAppearanceNeedsReview": true
+    },
+    "sks_plainjane": {
+      "meshIds": [
+        "9276258448",
+        "9276261670",
+        "9276261078",
+        "9276260237"
+      ],
+      "available": true,
+      "family": "SKS",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
+      "textureID": "102561746214317"
+    },
+    "mare_foamshot": {
+      "meshIds": [
+        "8350209132",
+        "8350209611",
+        "8350210610",
+        "8350211256"
+      ],
+      "available": true,
+      "family": "Mare",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "75041484171385",
+        "NormalMap": "89295629740026",
+        "RoughnessMap": "126217095624705",
+        "MetalnessMap": "115309715991969"
+      }
+    },
+    "katana_voidedge": {
+      "meshIds": [
+        "14983759008"
+      ],
+      "available": true,
+      "family": "Katana",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15012855048",
+        "NormalMap": "15012854439",
+        "RoughnessMap": "15012854262",
+        "MetalnessMap": "15012854848"
+      },
+      "multiAppearanceNeedsReview": true
+    },
     "mare_trickshot": {
+      "kind": "variantModel",
+      "available": true,
+      "family": "Mare",
       "sourceMeshOverrides": {
         "16907782525": {
           "textureID": "16907786775",
@@ -15586,8 +15713,7 @@
           }
         }
       },
-      "available": true,
-      "family": "Mare",
+      "hidden": true,
       "modelData": {
         "anchorName": "Handle",
         "anchorScaleMode": "serializedAnchor",
@@ -16029,9 +16155,22 @@
             ]
           }
         ]
+      }
+    },
+    "taiga_star_chart": {
+      "meshIds": [
+        "14982925911"
+      ],
+      "meshOverrides": {
+        "14982925911": {
+          "removeSurfaceAppearance": true
+        }
       },
-      "hidden": true,
-      "kind": "variantModel"
+      "available": true,
+      "family": "Taiga",
+      "kind": "appearance",
+      "textureID": "100909297096859",
+      "displayName": "Star Chart"
     },
     "mare_rust": {
       "meshIds": [
@@ -16048,124 +16187,6 @@
         "NormalMap": "8969047074",
         "RoughnessMap": "8969056777",
         "MetalnessMap": "8969034988"
-      }
-    },
-    "chainsaw_chromatic": {
-      "meshIds": [
-        "14983349557",
-        "14983385267",
-        "14983386243",
-        "14983387157",
-        "14983387851",
-        "14983389607",
-        "14983390935",
-        "14983422513",
-        "14983424521",
-        "14983425394",
-        "14983425931"
-      ],
-      "available": true,
-      "family": "Chainsaw",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "16688109289",
-        "NormalMap": "16688110436",
-        "RoughnessMap": "16688110918",
-        "MetalnessMap": "16688109691"
-      }
-    },
-    "magnum_inferno": {
-      "meshIds": [
-        "6338511107",
-        "8379177333",
-        "8379178521",
-        "8379179282"
-      ],
-      "available": true,
-      "family": "Magnum",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "13565647644",
-        "NormalMap": "13565652460",
-        "RoughnessMap": "13565654437",
-        "MetalnessMap": "13565650923"
-      },
-      "multiAppearanceNeedsReview": true
-    },
-    "sks_plainjane": {
-      "meshIds": [
-        "9276258448",
-        "9276261670",
-        "9276261078",
-        "9276260237"
-      ],
-      "available": true,
-      "family": "SKS",
-      "kind": "appearance",
-      "removeSurfaceAppearance": true,
-      "textureID": "102561746214317"
-    },
-    "mare_foamshot": {
-      "meshIds": [
-        "8350209132",
-        "8350209611",
-        "8350210610",
-        "8350211256"
-      ],
-      "available": true,
-      "family": "Mare",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "75041484171385",
-        "NormalMap": "89295629740026",
-        "RoughnessMap": "126217095624705",
-        "MetalnessMap": "115309715991969"
-      }
-    },
-    "katana_hallowsblade": {
-      "meshIds": [
-        "14983759008"
-      ],
-      "available": true,
-      "family": "Katana",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15177260870",
-        "NormalMap": "15177262361",
-        "RoughnessMap": "15008390233",
-        "MetalnessMap": "15177261757"
-      }
-    },
-    "beretta_digital": {
-      "meshIds": [
-        "6274428173",
-        "8311208397",
-        "8311209510",
-        "8311210731",
-        "8311211346"
-      ],
-      "available": true,
-      "family": "Beretta",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "9341791793",
-        "NormalMap": "9341794310",
-        "RoughnessMap": "9341794971",
-        "MetalnessMap": "9341793470"
-      }
-    },
-    "shovel_conspiracy": {
-      "meshIds": [
-        "14983805568"
-      ],
-      "available": true,
-      "family": "Shovel",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "16911044501",
-        "NormalMap": "16911046381",
-        "RoughnessMap": "16911045496",
-        "MetalnessMap": "16911045794"
       }
     },
     "mp7_olive": {
@@ -16185,131 +16206,6 @@
         "NormalMap": "13404160425",
         "RoughnessMap": "13404161300",
         "MetalnessMap": "13404142924"
-      }
-    },
-    "mac10_lovelycamo": {
-      "meshIds": [
-        "8358093050",
-        "8358094024",
-        "8358094656"
-      ],
-      "available": true,
-      "family": "MAC-10",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "16357659168",
-        "NormalMap": "16357659168",
-        "RoughnessMap": "16357659168",
-        "MetalnessMap": "16357659168"
-      }
-    },
-    "baton_hocuspocus": {
-      "meshIds": [
-        "15449361723",
-        "15449362005",
-        "15449361446"
-      ],
-      "surfaceAppearance": {
-        "ColorMap": "139839259983350",
-        "NormalMap": "",
-        "RoughnessMap": "114051771373514",
-        "MetalnessMap": "116949799542942"
-      },
-      "available": true,
-      "family": "Baton",
-      "kind": "appearance",
-      "textureID": "120569401083766",
-      "displayName": "Hocus Pocus"
-    },
-    "tec9_cottoncloud": {
-      "meshIds": [
-        "8389619923",
-        "8389620604",
-        "8389621240"
-      ],
-      "available": true,
-      "family": "TEC-9",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "15998726079",
-        "NormalMap": "15998726484",
-        "RoughnessMap": "15998726721",
-        "MetalnessMap": "15998723939"
-      }
-    },
-    "machete_zk_bluegem": {
-      "available": true,
-      "surfaceAppearance": {
-        "ColorMap": "15039202907",
-        "NormalMap": "15039202907",
-        "RoughnessMap": "15039202907",
-        "MetalnessMap": "15039202907"
-      },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "15028992503",
-            "textureId": "15039202907",
-            "relativeCFrame": [
-              0,
-              1.4320831298828125,
-              0.00830078125,
-              1,
-              0,
-              0,
-              0,
-              -0.03229844570159912,
-              -0.9994783401489258,
-              0,
-              0.9994783401489258,
-              -0.03229844570159912
-            ],
-            "name": "ZKKnifeMesh",
-            "className": "MeshPart",
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.06279298663139343,
-              0.6775438189506531,
-              4.012657165527344
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
-        "anchorSize": [
-          0.107388943,
-          3.62446475,
-          0.456067443
-        ],
-        "anchorSizeMeshId": "14984016481"
-      },
-      "family": "Machete",
-      "kind": "modelSwap"
-    },
-    "aks_frostbite": {
-      "meshIds": [
-        "13703998357",
-        "8373294267",
-        "8373296137",
-        "8373297178",
-        "8373301410"
-      ],
-      "available": true,
-      "family": "AKS",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "86574930426293"
       }
     },
     "bat_cashcane": {
@@ -16461,20 +16357,69 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
         "anchorSize": [
           0.400000006,
           3.849999905,
           0.400000006
         ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983650592"
       },
       "family": "Bat",
       "kind": "modelSwap"
+    },
+    "mac10_lovelycamo": {
+      "meshIds": [
+        "8358093050",
+        "8358094024",
+        "8358094656"
+      ],
+      "available": true,
+      "family": "MAC-10",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "16357659168",
+        "NormalMap": "16357659168",
+        "RoughnessMap": "16357659168",
+        "MetalnessMap": "16357659168"
+      }
+    },
+    "aks_frostbite": {
+      "meshIds": [
+        "13703998357",
+        "8373294267",
+        "8373296137",
+        "8373297178",
+        "8373301410"
+      ],
+      "available": true,
+      "family": "AKS",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "86574930426293"
+      }
+    },
+    "baton_hocuspocus": {
+      "meshIds": [
+        "15449361723",
+        "15449362005",
+        "15449361446"
+      ],
+      "surfaceAppearance": {
+        "ColorMap": "139839259983350",
+        "NormalMap": "",
+        "RoughnessMap": "114051771373514",
+        "MetalnessMap": "116949799542942"
+      },
+      "available": true,
+      "family": "Baton",
+      "kind": "appearance",
+      "textureID": "120569401083766",
+      "displayName": "Hocus Pocus"
     },
     "machete_zk_rustic": {
       "available": true,
@@ -16521,51 +16466,20 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
       "kind": "modelSwap"
-    },
-    "taiga_star_chart": {
-      "meshIds": [
-        "14982925911"
-      ],
-      "meshOverrides": {
-        "14982925911": {
-          "removeSurfaceAppearance": true
-        }
-      },
-      "available": true,
-      "family": "Taiga",
-      "kind": "appearance",
-      "textureID": "100909297096859",
-      "displayName": "Star Chart"
-    },
-    "mac10_harvest": {
-      "meshIds": [
-        "8358093050",
-        "8358094024",
-        "8358094656"
-      ],
-      "available": true,
-      "family": "MAC-10",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "110907808308032",
-        "NormalMap": "132722015663125",
-        "RoughnessMap": "132722015663125",
-        "MetalnessMap": "77846936981374"
-      }
     },
     "m4a1_colonial": {
       "meshIds": [
@@ -16588,6 +16502,50 @@
         "MetalnessMap": "76424784449915"
       },
       "textureID": "79089334219309"
+    },
+    "shovel_conspiracy": {
+      "meshIds": [
+        "14983805568"
+      ],
+      "available": true,
+      "family": "Shovel",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "16911044501",
+        "NormalMap": "16911046381",
+        "RoughnessMap": "16911045496",
+        "MetalnessMap": "16911045794"
+      }
+    },
+    "mac10_harvest": {
+      "meshIds": [
+        "8358093050",
+        "8358094024",
+        "8358094656"
+      ],
+      "available": true,
+      "family": "MAC-10",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "110907808308032",
+        "NormalMap": "132722015663125",
+        "RoughnessMap": "132722015663125",
+        "MetalnessMap": "77846936981374"
+      }
+    },
+    "katana_hallowsblade": {
+      "meshIds": [
+        "14983759008"
+      ],
+      "available": true,
+      "family": "Katana",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15177260870",
+        "NormalMap": "15177262361",
+        "RoughnessMap": "15008390233",
+        "MetalnessMap": "15177261757"
+      }
     },
     "machete_zk_undead": {
       "available": true,
@@ -16634,16 +16592,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14984016481",
         "anchorSize": [
           0.107388943,
           3.62446475,
           0.456067443
         ],
+        "anchorMeshId": "14984016481",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14984016481"
       },
       "family": "Machete",
@@ -16712,16 +16670,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
         "anchorSize": [
           0.144665182,
           3.039668083,
           0.594120026
         ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983928996"
       },
       "family": "Rambo",
@@ -17357,100 +17315,20 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
       "kind": "modelSwap"
-    },
-    "wrench_hammer_blackpearl": {
-      "available": true,
-      "surfaceAppearance": {
-        "ColorMap": "15448169397",
-        "NormalMap": "15448168244",
-        "RoughnessMap": "15448167489",
-        "MetalnessMap": "15448168699"
-      },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "14984283674",
-            "textureId": "15448181005",
-            "className": "MeshPart",
-            "relativeCFrame": [
-              0,
-              0.466827392578125,
-              -0.0004882809880655259,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1
-            ],
-            "name": "HammerMesh",
-            "meshSize": [
-              6.394526482,
-              50,
-              21.56420517
-            ],
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.29106515645980835,
-              2.2758941650390625,
-              0.9815569519996643
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
-        "anchorSize": [
-          0.21553883,
-          2.29999876,
-          0.548638344
-        ],
-        "anchorSizeMeshId": "8501636555"
-      },
-      "family": "Wrench",
-      "kind": "modelSwap"
-    },
-    "crowbar_pry_night": {
-      "meshIds": [
-        "8999004640"
-      ],
-      "meshOverrides": {
-        "8999004640": {
-          "removeSurfaceAppearance": true
-        }
-      },
-      "available": true,
-      "family": "Crowbar",
-      "kind": "appearance",
-      "textureID": "99942793377072",
-      "displayName": "Pry Night"
     },
     "fal_wintermaroon": {
       "meshIds": [
@@ -17469,55 +17347,20 @@
         "MetalnessMap": "15710688958"
       }
     },
-    "katana_yuletide": {
+    "crowbar_pry_night": {
       "meshIds": [
-        "14983759008"
-      ],
-      "available": true,
-      "family": "Katana",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "78387945331940"
-      }
-    },
-    "scout_trail_marker": {
-      "meshIds": [
-        "9778535074",
-        "9778536281",
-        "9778537695",
-        "9778538440",
-        "9778539357",
-        "9778540201",
-        "9778540980"
+        "8999004640"
       ],
       "meshOverrides": {
-        "9778540201": {
-          "removeSurfaceAppearance": true
-        },
-        "9778538440": {
-          "removeSurfaceAppearance": true
-        },
-        "9778539357": {
-          "removeSurfaceAppearance": true
-        },
-        "9778537695": {
-          "removeSurfaceAppearance": true
-        },
-        "9778536281": {
-          "removeSurfaceAppearance": true
-        },
-        "9778540980": {
-          "removeSurfaceAppearance": true
-        },
-        "9778535074": {
+        "8999004640": {
           "removeSurfaceAppearance": true
         }
       },
       "available": true,
-      "family": "Scout",
+      "family": "Crowbar",
       "kind": "appearance",
-      "textureID": "118507659226472",
-      "displayName": "Trail Marker"
+      "textureID": "99942793377072",
+      "displayName": "Pry Night"
     },
     "rambo_bowie_forest": {
       "available": true,
@@ -17561,19 +17404,131 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983928996",
         "anchorSize": [
           0.144665182,
           3.039668083,
           0.594120026
         ],
+        "anchorMeshId": "14983928996",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983928996"
       },
       "family": "Rambo",
+      "kind": "modelSwap"
+    },
+    "tec9_diner": {
+      "meshIds": [
+        "8389619923",
+        "8389620604",
+        "8389621240"
+      ],
+      "available": true,
+      "family": "TEC-9",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "13712979305",
+        "NormalMap": "13703915693",
+        "RoughnessMap": "13712990125",
+        "MetalnessMap": "13712980107"
+      }
+    },
+    "scout_trail_marker": {
+      "meshIds": [
+        "9778535074",
+        "9778536281",
+        "9778537695",
+        "9778538440",
+        "9778539357",
+        "9778540201",
+        "9778540980"
+      ],
+      "meshOverrides": {
+        "9778540201": {
+          "removeSurfaceAppearance": true
+        },
+        "9778538440": {
+          "removeSurfaceAppearance": true
+        },
+        "9778539357": {
+          "removeSurfaceAppearance": true
+        },
+        "9778537695": {
+          "removeSurfaceAppearance": true
+        },
+        "9778536281": {
+          "removeSurfaceAppearance": true
+        },
+        "9778540980": {
+          "removeSurfaceAppearance": true
+        },
+        "9778535074": {
+          "removeSurfaceAppearance": true
+        }
+      },
+      "available": true,
+      "family": "Scout",
+      "kind": "appearance",
+      "textureID": "118507659226472",
+      "displayName": "Trail Marker"
+    },
+    "bat_cricket_vanilla": {
+      "available": true,
+      "surfaceAppearance": {
+        "ColorMap": "15449203020"
+      },
+      "modelData": {
+        "parts": [
+          {
+            "reflectance": 0,
+            "color": [
+              0.6392157077789307,
+              0.6352941393852234,
+              0.6470588445663452
+            ],
+            "meshId": "15447781718",
+            "textureId": "15449203020",
+            "relativeCFrame": [
+              0,
+              1.2505950927734375,
+              0.025715172290802002,
+              1,
+              0,
+              0,
+              0,
+              -0.9977436661720276,
+              0.06714078038930893,
+              0,
+              -0.06714078038930893,
+              -0.9977436661720276
+            ],
+            "name": "CricketBat",
+            "className": "MeshPart",
+            "transparency": 0,
+            "material": "Plastic",
+            "castShadow": true,
+            "size": [
+              0.47661253809928894,
+              3.838672637939453,
+              0.41791751980781555
+            ]
+          }
+        ],
+        "version": 1,
+        "anchorName": "DatabaseAnchor",
+        "anchorScaleMode": "capturedBaseModel",
+        "anchorSize": [
+          0.400000006,
+          3.849999905,
+          0.400000006
+        ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
+        "anchorSizeMeshId": "14983650592"
+      },
+      "family": "Bat",
       "kind": "modelSwap"
     },
     "deagle_nacho": {
@@ -17593,23 +17548,22 @@
         "MetalnessMap": "13937635046"
       }
     },
-    "uzi_smiley": {
+    "sks_paragon": {
       "meshIds": [
-        "8417351591",
-        "8417353134",
-        "8417354151",
-        "8417355116"
+        "9276258448",
+        "9276260237",
+        "9276261078",
+        "9276261670"
       ],
       "available": true,
-      "family": "Uzi",
+      "family": "SKS",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "13841666943",
-        "NormalMap": "13841669834",
-        "RoughnessMap": "13715505740",
-        "MetalnessMap": "13841669024"
-      },
-      "textureID": "13841671610"
+        "ColorMap": "15998710430",
+        "NormalMap": "15998710186",
+        "RoughnessMap": "15998707527",
+        "MetalnessMap": "15998710842"
+      }
     },
     "rpg7_twotone": {
       "meshIds": [
@@ -17641,81 +17595,6 @@
         "MetalnessMap": "16688338406"
       }
     },
-    "bat_cricket_bluegem": {
-      "available": true,
-      "surfaceAppearance": {
-        "ColorMap": "15449171966"
-      },
-      "modelData": {
-        "parts": [
-          {
-            "reflectance": 0,
-            "color": [
-              0.6392157077789307,
-              0.6352941393852234,
-              0.6470588445663452
-            ],
-            "meshId": "15447781718",
-            "textureId": "15449171966",
-            "relativeCFrame": [
-              0,
-              1.2505950927734375,
-              0.025715172290802002,
-              1,
-              0,
-              0,
-              0,
-              -0.9977436661720276,
-              0.06714078038930893,
-              0,
-              -0.06714078038930893,
-              -0.9977436661720276
-            ],
-            "name": "CricketBat",
-            "className": "MeshPart",
-            "transparency": 0,
-            "material": "Plastic",
-            "castShadow": true,
-            "size": [
-              0.47661253809928894,
-              3.838672637939453,
-              0.41791751980781555
-            ]
-          }
-        ],
-        "anchorName": "DatabaseAnchor",
-        "version": 1,
-        "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
-        "anchorSize": [
-          0.400000006,
-          3.849999905,
-          0.400000006
-        ],
-        "anchorSizeMeshId": "14983650592"
-      },
-      "family": "Bat",
-      "kind": "modelSwap"
-    },
-    "sawnoff_gold": {
-      "meshIds": [
-        "13702857957",
-        "13702858666",
-        "13702940602",
-        "6332444961",
-        "6332445788"
-      ],
-      "available": true,
-      "family": "Sawed-Off",
-      "kind": "appearance",
-      "surfaceAppearance": {
-        "ColorMap": "13714456145",
-        "NormalMap": "13702871512",
-        "RoughnessMap": "13702872174",
-        "MetalnessMap": "13702869725"
-      }
-    },
     "sawnoff_caution": {
       "meshIds": [
         "13702857957",
@@ -17733,18 +17612,21 @@
         "MetalnessMap": "10959371833"
       }
     },
-    "katana_gold": {
+    "ump_burntumber": {
       "meshIds": [
-        "14983759008"
+        "8604622147",
+        "8604623001",
+        "8604624774",
+        "8604634883"
       ],
       "available": true,
-      "family": "Katana",
+      "family": "UMP",
       "kind": "appearance",
       "surfaceAppearance": {
-        "ColorMap": "15012855048",
-        "NormalMap": "15012854439",
-        "RoughnessMap": "15012854262",
-        "MetalnessMap": "15012854848"
+        "ColorMap": "13842574571",
+        "NormalMap": "13841561295",
+        "RoughnessMap": "13713092610",
+        "MetalnessMap": "13841560451"
       }
     },
     "fnp_bloodshot": {
@@ -17767,6 +17649,40 @@
         "MetalnessMap": "13566119175"
       },
       "textureID": "13566144332"
+    },
+    "katana_gold": {
+      "meshIds": [
+        "14983759008"
+      ],
+      "available": true,
+      "family": "Katana",
+      "kind": "appearance",
+      "surfaceAppearance": {
+        "ColorMap": "15012855048",
+        "NormalMap": "15012854439",
+        "RoughnessMap": "15012854262",
+        "MetalnessMap": "15012854848"
+      }
+    },
+    "1911_oldglory": {
+      "surfaceAppearance": {
+        "ColorMap": "13948805827",
+        "NormalMap": "13948291596",
+        "RoughnessMap": "13948321939",
+        "MetalnessMap": "13948290980"
+      },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "13948805827",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
+      "displayName": "Old Glory"
     },
     "tec9_snakeskin": {
       "meshIds": [
@@ -17864,16 +17780,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
@@ -17961,16 +17877,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "8501636555",
         "anchorSize": [
           0.21553883,
           2.29999876,
           0.548638344
         ],
+        "anchorMeshId": "8501636555",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "8501636555"
       },
       "family": "Wrench",
@@ -18136,23 +18052,23 @@
       }
     },
     "1911_darkheart": {
-      "removeSurfaceAppearance": true,
-      "meshIds": [
-        "8969972509",
-        "8969974903",
-        "8969980449",
-        "8969981592"
-      ],
-      "textureID": "13564716720",
-      "available": true,
-      "family": "1911",
-      "kind": "appearance",
       "surfaceAppearance": {
         "ColorMap": "13564716720",
         "NormalMap": "13564718375",
         "RoughnessMap": "13564719235",
         "MetalnessMap": "13564717513"
       },
+      "meshIds": [
+        "8969972509",
+        "8969974903",
+        "8969980449",
+        "8969981592"
+      ],
+      "family": "1911",
+      "available": true,
+      "textureID": "13564716720",
+      "kind": "appearance",
+      "removeSurfaceAppearance": true,
       "displayName": "Darkheart"
     },
     "sshorty_gonggi": {
@@ -18259,16 +18175,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
         "anchorSize": [
           0.400000006,
           3.849999905,
           0.400000006
         ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983650592"
       },
       "family": "Bat",
@@ -18316,16 +18232,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983650592",
         "anchorSize": [
           0.400000006,
           3.849999905,
           0.400000006
         ],
+        "anchorMeshId": "14983650592",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983650592"
       },
       "family": "Bat",
@@ -18383,10 +18299,6 @@
           "TextureID": "117884423656010",
           "removeSurfaceAppearance": true
         },
-        "8417355116": {
-          "TextureID": "117884423656010",
-          "removeSurfaceAppearance": true
-        },
         "8417354151": {
           "TextureID": "117884423656010",
           "removeSurfaceAppearance": true
@@ -18395,17 +18307,27 @@
           "TextureID": "6274428273",
           "removeSurfaceAppearance": true
         },
-        "11797619234": {
-          "TextureID": "117884423656010",
-          "removeSurfaceAppearance": true
-        },
-        "11797608211": {
+        "8417355116": {
           "TextureID": "117884423656010",
           "removeSurfaceAppearance": true
         },
         "8417353134": {
           "TextureID": "117884423656010",
           "removeSurfaceAppearance": true
+        },
+        "11797608211": {
+          "TextureID": "117884423656010",
+          "removeSurfaceAppearance": false,
+          "surfaceAppearance": {
+            "ColorMap": "117884423656010"
+          }
+        },
+        "11797619234": {
+          "TextureID": "117884423656010",
+          "removeSurfaceAppearance": false,
+          "surfaceAppearance": {
+            "ColorMap": "117884423656010"
+          }
         }
       },
       "displayName": "Thin Ice"
@@ -18414,17 +18336,17 @@
       "meshIds": [
         "8501636555"
       ],
-      "removeSurfaceAppearance": true,
-      "available": true,
-      "family": "Wrench",
-      "kind": "appearance",
-      "textureID": "15695484616",
       "surfaceAppearance": {
         "ColorMap": "15695484616",
         "NormalMap": "15695484154",
         "RoughnessMap": "15695483770",
         "MetalnessMap": "15695484417"
-      }
+      },
+      "available": true,
+      "removeSurfaceAppearance": true,
+      "kind": "appearance",
+      "textureID": "15695484616",
+      "family": "Wrench"
     },
     "fal_majesty": {
       "meshIds": [
@@ -18570,16 +18492,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
@@ -18740,16 +18662,16 @@
             ]
           }
         ],
-        "anchorName": "DatabaseAnchor",
         "version": 1,
+        "anchorName": "DatabaseAnchor",
         "anchorScaleMode": "capturedBaseModel",
-        "anchorMode": "meshId",
-        "anchorMeshId": "14983469029",
         "anchorSize": [
           1.267835855,
           3.592608929,
           0.181230754
         ],
+        "anchorMeshId": "14983469029",
+        "anchorMode": "meshId",
         "anchorSizeMeshId": "14983469029"
       },
       "family": "Fire Axe",
