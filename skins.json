@@ -11012,28 +11012,6 @@
       "textureID": "115102237763832",
       "displayName": "Cabin Fever"
     },
-    "sledgehammer_mjolnir": {
-      "meshIds": [
-        "17436021285",
-        "17436021323"
-      ],
-      "available": true,
-      "family": "Sledgehammer",
-      "kind": "appearance",
-      "meshOverrides": {
-        "17436021285": {
-          "TextureID": "17433687816",
-          "surfaceAppearance": {
-            "MetalnessMap": "17433687516",
-            "NormalMap": "17433688494",
-            "RoughnessMap": "17433689102",
-            "ColorMap": "17433687370",
-            "AlphaMode": "Overlay"
-          }
-        }
-      },
-      "displayName": "Mjolnir"
-    },
     "scarh_gridlines": {
       "meshIds": [
         "13030911835",
